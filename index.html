@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avisos e Sorteios</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="faixa">
+    <a class="marca" href="index.html">Avisos e Sorteios</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="suave">A personal live-stream tool by Felipe Zaghetti</p>
+  <h1>Avisos e Sorteios</h1>
+  <p>
+    Avisos e Sorteios is a small desktop tool that I use only on my own computer during my own live streams
+    on YouTube (<a href="https://www.youtube.com/@FelpsLIVE">https://www.youtube.com/@FelpsLIVE</a>). It reads the live chat of my stream so
+    viewers can join on-screen giveaways and mini-games by typing a keyword in the chat. It is not sold,
+    distributed or offered to other people.
+  </p>
+
+  <div class="selo">
+    <!-- Replace this text with the official "Developed with YouTube" logo from the
+         YouTube Branding Guidelines: https://developers.google.com/youtube/terms/branding-guidelines -->
+    <span>Developed with YouTube</span>
+  </div>
+  <p class="suave">
+    This tool uses YouTube API Services. By taking part in my stream activities you agree to the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+    See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>,
+    my <a href="privacy.html">Privacy Policy</a> and my <a href="terms.html">Terms of Service</a>.
+  </p>
+
+  <h2>What it does</h2>
+  <div class="grade">
+    <div class="cartao">
+      <h3>Giveaways</h3>
+      <p>Viewers type a keyword in the chat to enter. The tool picks a random winner and shows the name on the stream.</p>
+    </div>
+    <div class="cartao">
+      <h3>Chat mini-games</h3>
+      <p>Viewers type a command in the chat to join a marble race shown on the stream. A small ranking keeps the points.</p>
+    </div>
+    <div class="cartao">
+      <h3>Stream overlays</h3>
+      <p>Alerts and chat-based scenes are shown in my streaming software (OBS) as overlays.</p>
+    </div>
+  </div>
+
+  <h2>How it uses the YouTube API</h2>
+  <ul>
+    <li>Read-only. It never uploads, edits, deletes or posts anything on YouTube.</li>
+    <li>It only reads the live chat of my own live streams, and only while I turn chat reading on.</li>
+    <li>It uses an API key. Viewers never sign in to this tool and it never accesses anyone's Google account.</li>
+    <li>Methods used: <code>videos.list</code> (once per stream) and <code>liveChatMessages.streamList</code>.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions or data requests: <a href="mailto:followthegamer@gmail.com">followthegamer@gmail.com</a></p>
+</main>
+
+<footer>
+  <div class="faixa">
+    <span>© 2026 Felps · Uses YouTube API Services</span>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
