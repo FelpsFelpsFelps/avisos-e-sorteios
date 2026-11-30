@@ -62,3 +62,5 @@ table { border-collapse: collapse; width: 100%; }
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--linha); vertical-align: top; }
 th { font-size: 15px; color: var(--suave); }
 footer .faixa { font-size: 15px; color: var(--suave); }
+.logo-yt { display: inline-block; margin: 4px 0 0 -24px; }
+.logo-yt img { display: block; max-width: 100%; height: auto; }
